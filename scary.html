@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бу👻</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Montserrat", sans-serif;
+      color: #fff;
+      background: #050507;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px 36px;
+      overflow: hidden;
+      animation: bgFlash 0.6s ease-out 1;
+    }
+
+    @keyframes bgFlash {
+      0% { background: #6b0000; }
+      50% { background: #1a0000; }
+      100% { background: #050507; }
+    }
+
+    @keyframes shakePop {
+      0% { transform: scale(0.35) rotate(-4deg); opacity: 0; }
+      25% { transform: scale(1.06) rotate(3deg); opacity: 1; }
+      45% { transform: scale(0.97) rotate(-3deg); }
+      65% { transform: scale(1.03) rotate(2deg); }
+      85% { transform: scale(0.99) rotate(-1deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      color: #ff4d6d;
+      margin: 0 0 14px;
+      text-align: center;
+      text-shadow: 0 0 22px rgba(255, 77, 109, 0.7);
+    }
+
+    .scary-img {
+      max-width: min(92vw, 560px);
+      max-height: 68vh;
+      width: auto;
+      height: auto;
+      border-radius: 16px;
+      border: 3px solid rgba(255, 77, 109, 0.6);
+      box-shadow: 0 0 45px rgba(255, 0, 50, 0.35);
+      animation: shakePop 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    p {
+      margin: 14px 0 0;
+      color: #cbd5e1;
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #fff;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .back-btn:hover {
+      background: rgba(255, 77, 109, 0.25);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <h1>Бу👻</h1>
+  <img class="scary-img" src="photos/scary.jpg" alt="Сюрприз">
+  <p>я знаю тебе страшно</p>
+  <a class="back-btn" href="index.html">← Фух, назад на главную</a>
+</body>
+</html>

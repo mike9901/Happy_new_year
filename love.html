@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I love you ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Montserrat", sans-serif;
+      color: #fff;
+      background: radial-gradient(circle at top, #2a183b 0%, #0b132b 60%, #070b18 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(3rem, 10vw, 5.5rem);
+      font-weight: 700;
+      margin: 0 0 24px;
+      background: linear-gradient(90deg, #fff3b0, #ff6b8b, #f4c95d, #fff3b0);
+      background-size: 250% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 4s linear infinite;
+      filter: drop-shadow(0 0 24px rgba(255, 107, 139, 0.45));
+    }
+
+    @keyframes shimmer {
+      to { background-position: 250% center; }
+    }
+
+    .love-img {
+      max-width: min(92vw, 460px);
+      max-height: 62vh;
+      width: auto;
+      height: auto;
+      border-radius: 22px;
+      border: 3px solid rgba(255, 107, 139, 0.65);
+      box-shadow: 0 0 40px rgba(255, 107, 139, 0.35), 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 26px;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 107, 139, 0.5);
+      color: #fff;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .back-btn:hover {
+      background: rgba(255, 107, 139, 0.25);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <h1>I love you ❤️</h1>
+  <img class="love-img" src="photos/122.jpg" alt="I love you">
+  <a class="back-btn" href="index.html">← Назад на главную</a>
+</body>
+</html>

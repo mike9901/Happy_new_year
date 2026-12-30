@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Супер эдит только для тебя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Montserrat", sans-serif;
+      color: #f8f5f0;
+      background: radial-gradient(circle at top, #1f325c 0%, #0b132b 58%, #070b18 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 40px;
+    }
+
+    h1 {
+      font-family: "Marck Script", cursive;
+      font-size: clamp(2.2rem, 6vw, 3.3rem);
+      font-weight: 400;
+      color: #f4c95d;
+      margin: 0 0 8px;
+      text-align: center;
+      text-shadow: 0 0 18px rgba(244, 201, 93, 0.4);
+    }
+
+    .subtitle {
+      color: #cbd5e1;
+      margin: 0 0 24px;
+      text-align: center;
+      font-size: 0.98rem;
+    }
+
+    /* Новогодняя светящаяся рамка */
+    .video-frame {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      padding: 14px;
+      border-radius: 26px;
+      background: linear-gradient(135deg, #f4c95d, #d97706, #ff6b8b, #f4c95d);
+      box-shadow:
+        0 0 28px rgba(244, 201, 93, 0.35),
+        0 0 55px rgba(255, 107, 139, 0.18),
+        0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .video-inner {
+      background: #0b132b;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 243, 176, 0.4);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      max-height: 72vh;
+      background: #000;
+    }
+
+    .lights {
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 6px 2px;
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 26px;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(244, 201, 93, 0.45);
+      color: #f8f5f0;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .back-btn:hover {
+      background: rgba(244, 201, 93, 0.2);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <h1>Супер эдит только для тебя</h1>
+  <p class="subtitle">Включай</p>
+
+  <div class="video-frame">
+    <div class="video-inner">
+      <video src="videos/edit.mp4" controls playsinline></video>
+    </div>
+    <div class="lights">✨ 🎄 ⭐ ❄️ 🎁 ⭐ 🎄 ✨</div>
+  </div>
+
+  <a class="back-btn" href="index.html">← Назад на главную</a>
+</body>
+</html>
