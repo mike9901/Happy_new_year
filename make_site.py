@@ -34,8 +34,8 @@ LETTER_PARAGRAPHS = [
 ]
 SIGNATURE = "С любовью, твой ❤️Мики"
 
-# Ваши фото из папки photos/
-PHOTOS = [
+# Ваши фото из папки Photos/
+Photos = [
     ("1.jpg", "Самая"),
     ("2.jpg", "красивая"),
     ("3.jpg", "девочка"),
@@ -58,7 +58,7 @@ VIDEO_FILE = "edit.mp4"
 VIDEO_TITLE = "Супер эдит только для тебя"
 VIDEO_CAPTION = "Включай"
 
-# Страшная фотка из папки photos/
+# Страшная фотка из папки Photos/
 SCARY_FILE = "scary.jpg"
 SCARY_TITLE = "Бу👻"
 SCARY_CAPTION = "я знаю тебе страшно"
@@ -90,12 +90,12 @@ letter_html = "\n".join(
     f"      <p>{html.escape(p)}</p>" for p in LETTER_PARAGRAPHS
 )
 
-photos_html = "\n".join(
+Photos_html = "\n".join(
     f"""      <figure class="photo-card">
-        <img src="photos/{html.escape(filename)}" alt="{html.escape(caption)}" loading="lazy">
+        <img src="Photos/{html.escape(filename)}" alt="{html.escape(caption)}" loading="lazy">
         <figcaption>{html.escape(caption)}</figcaption>
       </figure>"""
-    for filename, caption in PHOTOS
+    for filename, caption in Photos
 )
 
 coupons_html = "\n".join(
@@ -554,7 +554,7 @@ index_html = f"""<!DOCTYPE html>
     <section class="card">
       <h2>Наши моменты вместе и моя красотка</h2>
       <div class="gallery">
-{photos_html}
+{Photos_html}
       </div>
     </section>
 
@@ -974,7 +974,7 @@ scary_html = f"""<!DOCTYPE html>
 </head>
 <body>
   <h1>{html.escape(SCARY_TITLE)}</h1>
-  <img class="scary-img" src="photos/{html.escape(SCARY_FILE)}" alt="Сюрприз">
+  <img class="scary-img" src="Photos/{html.escape(SCARY_FILE)}" alt="Сюрприз">
   <p>{html.escape(SCARY_CAPTION)}</p>
   <a class="back-btn" href="index.html">← Фух, назад на главную</a>
 </body>
@@ -1052,7 +1052,7 @@ love_html = f"""<!DOCTYPE html>
 </head>
 <body>
   <h1>{html.escape(LOVE_TITLE)}</h1>
-  <img class="love-img" src="photos/{html.escape(LOVE_PHOTO_FILE)}" alt="I love you">
+  <img class="love-img" src="Photos/{html.escape(LOVE_PHOTO_FILE)}" alt="I love you">
   <a class="back-btn" href="index.html">← Назад на главную</a>
 </body>
 </html>
